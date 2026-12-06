@@ -1009,6 +1009,7 @@ print("Macro: Stopping")
         self.status_label.configure(text="Active - ON - made by yamanist", text_color="#00ff88")
 
     def _update_status_inactive(self):
+        print("Updating status to inactive")
         self.status_dot.configure(text_color="#555577")
         self.status_label.configure(text="Ready - OFF - made by yamanist", text_color=TEXT_SECONDARY)
 
