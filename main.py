@@ -73,7 +73,7 @@ class MacroApp(ctk.CTk):
         self.after(10, self._set_appwindow)
 
         self.lift()
-        # This brings the window to the front on startup
+# this just pops the window to the front when starting
         self.attributes("-topmost", True)
         self.after(500, lambda: self.attributes("-topmost", False))
 
